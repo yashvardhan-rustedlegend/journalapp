@@ -29,9 +29,9 @@ public class AdminController {
     }
 
     @PostMapping
-    public ResponseEntity<?> createAdminUser(User user){
+    public ResponseEntity<?> createAdminUser(User  user){
         try{
-            userService.saveEntry(user);
+            userService.saveAdminEntry(user);
             return new ResponseEntity<>(user,HttpStatus.OK);
         }catch(Exception e){
             return new ResponseEntity<>(user,HttpStatus.BAD_REQUEST);
